@@ -1,0 +1,32 @@
+{
+ "cours": 222.7,
+ "bpa_prevu": 12.56097,
+ "pairs": {
+  "LR.PA": {
+   "enterpriseToEbitda": 16.72,
+   "forwardPE": 18.217243,
+   "shortName": "LEGRAND"
+  },
+  "SIE.DE": {
+   "enterpriseToEbitda": 18.111,
+   "forwardPE": 19.154318,
+   "shortName": "SIEMENS AG                    N"
+  },
+  "ABBN.SW": {
+   "enterpriseToEbitda": 17.404,
+   "forwardPE": 22.246412,
+   "shortName": "ABB LTD N"
+  },
+  "ETN": {
+   "enterpriseToEbitda": 20.465,
+   "forwardPE": 19.429155,
+   "shortName": "Eaton Corporation, PLC"
+  },
+  "EMR": {
+   "enterpriseToEbitda": 15.598,
+   "forwardPE": 18.989473,
+   "shortName": "Emerson Electric Company"
+  }
+ },
+ "date": "2026-12-07"
+}
